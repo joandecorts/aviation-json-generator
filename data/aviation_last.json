@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T09:40:41.787837+00:00",
+  "generated_at_utc": "2026-11-30T10:05:33.344362+00:00",
   "airports": [
     {
       "icao": "LEGE",
@@ -30,8 +30,8 @@
       "icao": "LEBL",
       "name": "Barcelona – El Prat",
       "metar": {
-        "issued": "2026-11-30T09:30:00.000Z",
-        "raw": "METAR LEBL 300930Z 32007KT 290V350 9999 OVC027 13/09 Q1028 NOSIG",
+        "issued": "2026-11-30T10:00:00.000Z",
+        "raw": "METAR LEBL 301000Z 32007KT 270V010 9999 OVC028 13/08 Q1028 NOSIG",
         "fields": {
           "category": "MVFR",
           "visibility_m": 10000,
@@ -42,7 +42,7 @@
             "gust_kt": null
           },
           "temp_c": 13,
-          "dewpoint_c": 9,
+          "dewpoint_c": 8,
           "qnh_hpa": 1028
         }
       },
