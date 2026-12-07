@@ -1,29 +1,29 @@
 {
-  "generated_at_utc": "2026-12-07T23:25:32.625006+00:00",
+  "generated_at_utc": "2026-12-07T23:30:49.900104+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2026-12-07T22:30:00.000Z",
-        "raw": "METAR LEGE 072230Z 29002KT 3000 0750 R19/1700U R01/1400U BR PRFG FEW001 04/04 Q1035 NOSIG",
+        "issued": "2026-12-07T23:00:00.000Z",
+        "raw": "METAR LEGE 072300Z 00000KT 5000 2000 BR FEW002 03/03 Q1034 NOSIG",
         "fields": {
-          "category": "IFR",
+          "category": "MVFR",
           "visibility_m": null,
           "ceiling_ft": null,
           "wind": {
-            "dir": "290",
-            "speed_kt": 2,
+            "dir": "000",
+            "speed_kt": 0,
             "gust_kt": null
           },
-          "temp_c": 4,
-          "dewpoint_c": 4,
-          "qnh_hpa": 1035
+          "temp_c": 3,
+          "dewpoint_c": 3,
+          "qnh_hpa": 1034
         }
       },
       "taf": {
-        "issued": "2026-12-07T17:00:00.000Z",
-        "raw": "TAF LEGE 071700Z 0718/0818 VRB03KT 9999 FEW015 TX15/0813Z TN04/0806Z TEMPO 0718/0808 3000 BR BCFG BKN009 PROB30 TEMPO 0800/0806 0800 FG VV002 TEMPO 0816/0818 3000 BR"
+        "issued": "2026-12-07T23:00:00.000Z",
+        "raw": "TAF LEGE 072300Z 0800/0824 VRB04KT 9999 FEW015 TX15/0813Z TN04/0806Z TEMPO 0800/0809 3000 BR BCFG BKN009 PROB30 TEMPO 0800/0806 0800 FG VV002 TEMPO 0810/0814 18008KT PROB30 TEMPO 0817/0824 3000 BR BCFG BKN014"
       }
     },
     {
@@ -47,8 +47,8 @@
         }
       },
       "taf": {
-        "issued": "2026-12-07T17:00:00.000Z",
-        "raw": "TAF LEBL 071700Z 0718/0818 VRB04KT CAVOK TX15/0812Z TN06/0806Z BECMG 0720/0722 33008KT PROB40 TEMPO 0805/0809 32014G24KT BECMG 0810/0812 VRB04KT BECMG 0817/0818 33008KT"
+        "issued": "2026-12-07T23:00:00.000Z",
+        "raw": "TAF LEBL 072300Z 0800/0824 34008KT 9999 FEW010 TX15/0812Z TN06/0806Z PROB40 TEMPO 0806/0809 34015G25KT TEMPO 0810/0813 12008KT TEMPO 0813/0816 21010KT"
       }
     }
   ]
