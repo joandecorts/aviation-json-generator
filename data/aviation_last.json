@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T11:05:34.112074+00:00",
+  "generated_at_utc": "2026-12-13T11:25:37.413101+00:00",
   "airports": [
     {
       "icao": "LEGE",
@@ -22,8 +22,8 @@
         }
       },
       "taf": {
-        "issued": "2026-12-13T05:00:00.000Z",
-        "raw": "TAF LEGE 130500Z 1306/1406 VRB04KT 9999 FEW020 TX18/1313Z TN03/1306Z PROB30 TEMPO 1306/1308 3000 BR BKN010 PROB40 TEMPO 1318/1406 29006KT PROB40 TEMPO 1323/1402 3000 BR BKN010"
+        "issued": "2026-12-13T11:00:00.000Z",
+        "raw": "TAF LEGE 131100Z 1312/1412 VRB04KT 9999 FEW040 TX14/1313Z TN05/1406Z PROB30 TEMPO 1323/1406 3000 BR BKN010"
       }
     },
     {
