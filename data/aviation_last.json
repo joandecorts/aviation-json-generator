@@ -1,23 +1,23 @@
 {
-  "generated_at_utc": "2026-12-14T15:40:44.120412+00:00",
+  "generated_at_utc": "2026-12-14T15:51:01.790611+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2026-12-14T15:30:00.000Z",
-        "raw": "METAR LEGE 141530Z VRB02KT CAVOK 16/07 Q1025 NOSIG",
+        "issued": "2026-12-14T14:30:00.000Z",
+        "raw": "METAR LEGE 141430Z 20003KT 160V240 CAVOK 16/06 Q1025 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "VRB",
-            "speed_kt": 2,
+            "dir": "200",
+            "speed_kt": 3,
             "gust_kt": null
           },
           "temp_c": 16,
-          "dewpoint_c": 7,
+          "dewpoint_c": 6,
           "qnh_hpa": 1025
         }
       },
