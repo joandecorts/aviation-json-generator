@@ -1,37 +1,37 @@
 {
-  "generated_at_utc": "2026-12-16T06:30:56.808243+00:00",
+  "generated_at_utc": "2026-12-16T06:35:46.856541+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2026-12-16T06:00:00.000Z",
-        "raw": "METAR LEGE 160600Z VRB01KT 4000 0600 R19/1200U R01/P2000 BR BCFG NSC 02/02 Q1028 NOSIG",
+        "issued": "2026-12-16T06:30:00.000Z",
+        "raw": "METAR LEGE 160630Z 26003KT 5000 0200 R19/0400D R01/P2000 BR BCFG SCT001 BKN020 04/04 Q1028 NOSIG",
         "fields": {
-          "category": "IFR",
+          "category": "MVFR",
           "visibility_m": null,
           "ceiling_ft": null,
           "wind": {
-            "dir": "VRB",
-            "speed_kt": 1,
+            "dir": "260",
+            "speed_kt": 3,
             "gust_kt": null
           },
-          "temp_c": 2,
-          "dewpoint_c": 2,
+          "temp_c": 4,
+          "dewpoint_c": 4,
           "qnh_hpa": 1028
         }
       },
       "taf": {
-        "issued": "2026-12-16T05:00:00.000Z",
-        "raw": "TAF LEGE 160500Z 1606/1706 20015KT 9000 BKN015 TX18/1613Z TN04/1606Z TEMPO 1606/1610 2000 BR BKN005 TEMPO 1606/1609 0100 FG VV001 BECMG 1610/1612 20015KT PROB40 TEMPO 1612/1616 20015G25KT PROB40 TEMPO 1617/1706 4000 BR"
+        "issued": "2026-12-16T06:16:00.000Z",
+        "raw": "TAF AMD LEGE 160616Z 1606/1706 VRB03KT 9000 BKN015 TX18/1613Z TN04/1606Z TEMPO 1606/1610 3000 BR BCFG BKN005 TEMPO 1606/1609 0100 FG VV001 BECMG 1610/1612 20015KT PROB40 TEMPO 1612/1616 20015G25KT PROB40 TEMPO 1617/1706 4000 BR"
       }
     },
     {
       "icao": "LEBL",
       "name": "Barcelona – El Prat",
       "metar": {
-        "issued": "2026-12-16T06:00:00.000Z",
-        "raw": "METAR LEBL 160600Z 32012KT CAVOK 06/04 Q1029 NOSIG",
+        "issued": "2026-12-16T06:30:00.000Z",
+        "raw": "METAR LEBL 160630Z 32012KT 9999 FEW030 06/03 Q1029 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
@@ -42,7 +42,7 @@
             "gust_kt": null
           },
           "temp_c": 6,
-          "dewpoint_c": 4,
+          "dewpoint_c": 3,
           "qnh_hpa": 1029
         }
       },
