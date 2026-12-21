@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-21T17:25:37.245400+00:00",
+  "generated_at_utc": "2026-12-21T17:31:14.265687+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2026-12-21T17:00:00.000Z",
-        "raw": "METAR LEGE 211700Z VRB02KT 9999 FEW030 09/04 Q1012 NOSIG",
+        "issued": "2026-12-21T16:30:00.000Z",
+        "raw": "METAR LEGE 211630Z 24003KT 190V300 CAVOK 09/04 Q1012 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "VRB",
-            "speed_kt": 2,
+            "dir": "240",
+            "speed_kt": 3,
             "gust_kt": null
           },
           "temp_c": 9,
@@ -47,8 +47,8 @@
         }
       },
       "taf": {
-        "issued": "2026-12-21T16:09:00.000Z",
-        "raw": "TAF AMD LEBL 211609Z 2116/2212 32010KT CAVOK TX13/2116Z TN11/2206Z TEMPO 2116/2205 VRB04KT BECMG 2123/2201 24010KT BECMG 2206/2208 34010KT PROB30 TEMPO 2122/2207 -RA FEW060TCU"
+        "issued": "2026-12-21T17:00:00.000Z",
+        "raw": "TAF LEBL 211700Z 2118/2218 32010KT CAVOK TX15/2213Z TN11/2206Z TEMPO 2118/2205 VRB04KT PROB30 TEMPO 2122/2207 -RA FEW060TCU BECMG 2123/2201 24010KT BECMG 2206/2208 34010KT TEMPO 2214/2215 34015G25KT PROB30 TEMPO 2215/2218 RA FEW020TCU TEMPO 2216/2217 05010KT"
       }
     }
   ]
