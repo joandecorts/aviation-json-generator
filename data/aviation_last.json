@@ -1,37 +1,37 @@
 {
-  "generated_at_utc": "2026-12-24T05:05:41.344431+00:00",
+  "generated_at_utc": "2026-12-24T05:35:44.137554+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2026-12-24T05:00:00.000Z",
-        "raw": "METAR LEGE 240500Z 05001KT CAVOK 00/M01 Q1028 NOSIG",
+        "issued": "2026-12-24T05:30:00.000Z",
+        "raw": "METAR LEGE 240530Z 08001KT CAVOK M00/M02 Q1028 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "050",
+            "dir": "080",
             "speed_kt": 1,
             "gust_kt": null
           },
           "temp_c": 0,
-          "dewpoint_c": -1,
+          "dewpoint_c": -2,
           "qnh_hpa": 1028
         }
       },
       "taf": {
-        "issued": "2026-12-23T23:00:00.000Z",
-        "raw": "TAF LEGE 232300Z 2400/2424 VRB04KT CAVOK TX20/2412Z TNM00/2406Z PROB30 TEMPO 2416/2420 4000 BR"
+        "issued": "2026-12-24T05:00:00.000Z",
+        "raw": "TAF LEGE 240500Z 2406/2506 VRB04KT CAVOK TX20/2412Z TNM00/2406Z PROB30 TEMPO 2416/2420 4000 BR"
       }
     },
     {
       "icao": "LEBL",
       "name": "Barcelona – El Prat",
       "metar": {
-        "issued": "2026-12-24T05:00:00.000Z",
-        "raw": "METAR LEBL 240500Z 33014KT CAVOK 07/03 Q1029 NOSIG",
+        "issued": "2026-12-24T05:30:00.000Z",
+        "raw": "METAR LEBL 240530Z 33014KT CAVOK 07/03 Q1029 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
@@ -47,8 +47,8 @@
         }
       },
       "taf": {
-        "issued": "2026-12-23T23:00:00.000Z",
-        "raw": "TAF LEBL 232300Z 2400/2424 34009KT CAVOK TX17/2413Z TN06/2406Z PROB40 TEMPO 2406/2412 34015G25KT PROB40 TEMPO 2412/2415 24010KT PROB40 TEMPO 2418/2424 34015G25KT"
+        "issued": "2026-12-24T05:00:00.000Z",
+        "raw": "TAF LEBL 240500Z 2406/2506 34009KT CAVOK TX17/2413Z TN10/2506Z PROB40 TEMPO 2406/2412 34015G25KT PROB40 TEMPO 2412/2417 22010KT PROB40 TEMPO 2418/2506 34015G25KT"
       }
     }
   ]
