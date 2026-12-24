@@ -1,23 +1,23 @@
 {
-  "generated_at_utc": "2026-12-24T16:10:47.331411+00:00",
+  "generated_at_utc": "2026-12-24T16:36:01.125253+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2026-12-24T16:00:00.000Z",
-        "raw": "METAR LEGE 241600Z 00000KT CAVOK 13/07 Q1027 NOSIG",
+        "issued": "2026-12-24T16:30:00.000Z",
+        "raw": "METAR LEGE 241630Z VRB02KT CAVOK 10/06 Q1027 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "000",
-            "speed_kt": 0,
+            "dir": "VRB",
+            "speed_kt": 2,
             "gust_kt": null
           },
-          "temp_c": 13,
-          "dewpoint_c": 7,
+          "temp_c": 10,
+          "dewpoint_c": 6,
           "qnh_hpa": 1027
         }
       },
@@ -30,18 +30,18 @@
       "icao": "LEBL",
       "name": "Barcelona – El Prat",
       "metar": {
-        "issued": "2026-12-24T16:00:00.000Z",
-        "raw": "METAR LEBL 241600Z 32012KT 260V350 CAVOK 16/05 Q1028 NOSIG",
+        "issued": "2026-12-24T16:30:00.000Z",
+        "raw": "METAR LEBL 241630Z 33013KT 290V350 CAVOK 15/05 Q1028 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "320",
-            "speed_kt": 12,
+            "dir": "330",
+            "speed_kt": 13,
             "gust_kt": null
           },
-          "temp_c": 16,
+          "temp_c": 15,
           "dewpoint_c": 5,
           "qnh_hpa": 1028
         }
