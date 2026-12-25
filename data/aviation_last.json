@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T07:05:41.939043+00:00",
+  "generated_at_utc": "2026-12-25T07:10:58.807055+00:00",
   "airports": [
     {
       "icao": "LEGE",
@@ -30,14 +30,14 @@
       "icao": "LEBL",
       "name": "Barcelona – El Prat",
       "metar": {
-        "issued": "2026-12-25T06:30:00.000Z",
-        "raw": "METAR LEBL 250630Z 32021KT CAVOK 11/04 Q1026 NOSIG",
+        "issued": "2026-12-25T07:00:00.000Z",
+        "raw": "METAR LEBL 250700Z 31021G32KT 280V340 CAVOK 11/04 Q1026 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "320",
+            "dir": "310",
             "speed_kt": 21,
             "gust_kt": null
           },
@@ -47,8 +47,8 @@
         }
       },
       "taf": {
-        "issued": "2026-12-25T05:00:00.000Z",
-        "raw": "TAF LEBL 250500Z 2506/2606 33007KT CAVOK TX19/2513Z TN11/2506Z PROB30 TEMPO 2506/2508 34015G25KT TEMPO 2508/2517 VRB04KT"
+        "issued": "2026-12-25T07:03:00.000Z",
+        "raw": "TAF AMD LEBL 250703Z 2507/2606 33012KT CAVOK TX19/2513Z TN11/2606Z TEMPO 2507/2510 32020G30KT TEMPO 2508/2517 VRB04KT PROB30 TEMPO 2518/2606 35015G25KT"
       }
     }
   ]
