@@ -1,54 +1,54 @@
 {
-  "generated_at_utc": "2026-12-25T17:11:01.128846+00:00",
+  "generated_at_utc": "2026-12-25T17:35:47.132164+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2026-12-25T17:00:00.000Z",
-        "raw": "METAR LEGE 251700Z 00000KT CAVOK 12/07 Q1024 NOSIG",
+        "issued": "2026-12-25T17:30:00.000Z",
+        "raw": "METAR LEGE 251730Z VRB01KT CAVOK 13/04 Q1024 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "000",
-            "speed_kt": 0,
+            "dir": "VRB",
+            "speed_kt": 1,
             "gust_kt": null
           },
-          "temp_c": 12,
-          "dewpoint_c": 7,
+          "temp_c": 13,
+          "dewpoint_c": 4,
           "qnh_hpa": 1024
         }
       },
       "taf": {
-        "issued": "2026-12-25T11:00:00.000Z",
-        "raw": "TAF LEGE 251100Z 2512/2612 VRB04KT CAVOK TX21/2513Z TN07/2606Z PROB30 TEMPO 2602/2606 3000 BR"
+        "issued": "2026-12-25T17:00:00.000Z",
+        "raw": "TAF LEGE 251700Z 2518/2618 VRB04KT CAVOK TX18/2613Z TN07/2606Z"
       }
     },
     {
       "icao": "LEBL",
       "name": "Barcelona – El Prat",
       "metar": {
-        "issued": "2026-12-25T17:00:00.000Z",
-        "raw": "METAR LEBL 251700Z 32010KT 270V350 CAVOK 16/05 Q1024 NOSIG",
+        "issued": "2026-12-25T17:30:00.000Z",
+        "raw": "METAR LEBL 251730Z 32014KT CAVOK 16/04 Q1025 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
             "dir": "320",
-            "speed_kt": 10,
+            "speed_kt": 14,
             "gust_kt": null
           },
           "temp_c": 16,
-          "dewpoint_c": 5,
-          "qnh_hpa": 1024
+          "dewpoint_c": 4,
+          "qnh_hpa": 1025
         }
       },
       "taf": {
-        "issued": "2026-12-25T11:00:00.000Z",
-        "raw": "TAF LEBL 251100Z 2512/2612 33012KT CAVOK TX20/2513Z TN08/2606Z PROB40 TEMPO 2512/2518 25005KT PROB30 TEMPO 2518/2606 35015G25KT BECMG 2606/2608 VRB04KT"
+        "issued": "2026-12-25T17:00:00.000Z",
+        "raw": "TAF LEBL 251700Z 2518/2618 33012KT CAVOK TX18/2613Z TN08/2606Z PROB30 TEMPO 2520/2606 35015G25KT BECMG 2611/2613 VRB04KT TEMPO 2612/2618 22010KT"
       }
     }
   ]
