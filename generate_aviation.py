@@ -221,6 +221,8 @@ def publish_payload(payload):
 
     for attempt in range(1, max_attempts + 1):
         print(f"🚀 AUTO RETRY PRO: intent {attempt}/{max_attempts}")
+        started_utc = datetime.now(timezone.utc).isoformat()
+        started = time.monotonic()
         try:
             r = requests.post(
                 PUBLISH_URL,
@@ -232,6 +234,20 @@ def publish_payload(payload):
             )
             status = r.status_code
             print(f"PUBLICATION HTTP: {status}")
+            ray = r.headers.get("CF-RAY", "")
+            # Accept only the expected Ray ID format; never log arbitrary headers.
+            ray_id, sep, edge = ray.partition("-")
+            valid_ray = (sep and len(ray_id) == 16 and
+                         all(c in "0123456789abcdefABCDEF" for c in ray_id) and
+                         len(edge) == 3 and edge.isascii() and edge.isalpha())
+            print("=== NETWORK INTELLIGENCE PRO ===")
+            print(f"UTC: {started_utc}")
+            print(f"ATTEMPT: {attempt}/{max_attempts}")
+            print(f"HTTP: {status}")
+            print(f"CF-RAY: {ray if valid_ray else 'N/A'}")
+            print(f"CF-EDGE: {edge.upper() if valid_ray else 'N/A'}")
+            print(f"RESPONSE-TIME: {time.monotonic() - started:.3f} s")
+            print("================================")
             if status == 200 and r.text.strip() == "OK":
                 print("✅ JSON estructurat publicat correctament")
                 return
