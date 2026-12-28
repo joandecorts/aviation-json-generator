@@ -144,6 +144,43 @@ def issued_signature(payload):
     return sorted(signature, key=lambda x: x.get("icao") or "")
 
 
+def preserve_latest_reports(payload, cached_payload):
+    """Evita regressions temporals METAR/TAF per aeroport."""
+    def issued_time(report):
+        if not isinstance(report, dict) or not report.get("raw"):
+            return None
+        try:
+            stamp = datetime.fromisoformat(report["issued"].replace("Z", "+00:00"))
+            return stamp.astimezone(timezone.utc) if stamp.tzinfo else None
+        except (KeyError, TypeError, ValueError, AttributeError):
+            return None
+
+    previous = {
+        airport["icao"]: airport
+        for airport in (cached_payload or {}).get("airports", [])
+    }
+
+    for airport in payload["airports"]:
+        icao = airport["icao"]
+        old_airport = previous.get(icao, {})
+        for kind in ("metar", "taf"):
+            old = old_airport.get(kind)
+            new = airport.get(kind)
+            old_time = issued_time(old)
+            new_time = issued_time(new)
+
+            if old_time is not None and (new_time is None or new_time <= old_time):
+                airport[kind] = old
+                if new_time is None or new_time < old_time:
+                    print(f"ANTI-ROLLBACK PRO: {icao} {kind.upper()} - conservat {old['issued']}")
+            elif new_time is None:
+                airport[kind] = None
+            else:
+                print(f"ANTI-ROLLBACK PRO: {icao} {kind.upper()} - acceptat {new['issued']}")
+
+    return payload
+
+
 def has_new_data(new_payload, old_payload):
     """Decideix si cal publicar comparant issued METAR/TAF."""
     new_sig = issued_signature(new_payload)
@@ -239,6 +276,7 @@ def main():
     }
 
     cached_payload = load_cached_payload()
+    payload = preserve_latest_reports(payload, cached_payload)
 
     if not has_new_data(payload, cached_payload):
         return
