@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T23:05:55.095246+00:00",
+  "generated_at_utc": "2026-12-28T23:25:42.193584+00:00",
   "airports": [
     {
       "icao": "LEGE",
@@ -47,8 +47,8 @@
         }
       },
       "taf": {
-        "issued": "2026-12-28T17:00:00.000Z",
-        "raw": "TAF LEBL 281700Z 2818/2918 VRB04KT 9999 FEW015 TX14/2914Z TN08/2907Z BECMG 2822/2824 34012KT BECMG 2912/2914 35007KT PROB30 TEMPO 2912/2918 RA BKN014"
+        "issued": "2026-12-28T23:00:00.000Z",
+        "raw": "TAF LEBL 282300Z 2900/2924 34010KT 9999 FEW015 TX14/2914Z TN08/2907Z PROB30 TEMPO 2906/2924 RA BKN014 PROB40 TEMPO 2913/2921 VRB03KT"
       }
     }
   ]
