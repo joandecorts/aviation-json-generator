@@ -30,6 +30,8 @@ jobs:
           pip install -r requirements.txt
 
       - name: Generate and publish aviation JSON
+        env:
+          AVIATION_PUBLISH_KEY: ${{ secrets.AVIATION_PUBLISH_KEY }}
         run: |
           python generate_aviation.py
 
