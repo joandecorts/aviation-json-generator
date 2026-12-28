@@ -174,15 +174,42 @@ def save_cache(payload):
 
 
 def publish_payload(payload):
-    """Publica el JSON a Nominalia via PHP receptor."""
-    r = requests.post(
-        f"{PUBLISH_URL}?key={PUBLISH_KEY}",
-        json=payload,
-        headers={"Content-Type": "application/json"},
-        timeout=30
-    )
-    r.raise_for_status()
-    print("✅ JSON estructurat publicat correctament")
+    """Publica el JSON a Nominalia amb Auto Retry PRO."""
+    retry_status = {500, 501, 502, 503, 504, 520, 521, 522, 523, 524}
+    retry_delays = (5, 10, 20)
+    max_attempts = 4
+
+    for attempt in range(1, max_attempts + 1):
+        print(f"🚀 AUTO RETRY PRO: intent {attempt}/{max_attempts}")
+        try:
+            r = requests.post(
+                PUBLISH_URL,
+                params={"key": PUBLISH_KEY},
+                json=payload,
+                headers={"Content-Type": "application/json"},
+                timeout=30,
+                allow_redirects=False
+            )
+            status = r.status_code
+            print(f"PUBLICATION HTTP: {status}")
+            if status == 200 and r.text.strip() == "OK":
+                print("✅ JSON estructurat publicat correctament")
+                return
+            if status not in retry_status:
+                raise RuntimeError(f"Publicació no confirmada: HTTP {status}")
+            reason = f"HTTP {status}"
+        except requests.exceptions.SSLError:
+            raise RuntimeError("Error SSL: publicació cancel·lada") from None
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
+            reason = type(exc).__name__
+        except requests.exceptions.RequestException:
+            raise RuntimeError("Error de publicació no recuperable") from None
+
+        if attempt == max_attempts:
+            raise RuntimeError(f"Publicació fallida després de {max_attempts} intents: {reason}")
+        delay = retry_delays[attempt - 1]
+        print(f"⚠️ Error transitori: {reason}. Reintent en {delay} segons.")
+        time.sleep(delay)
 
 
 # ─────────────────────────────────────────────
