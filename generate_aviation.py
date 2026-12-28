@@ -32,7 +32,10 @@ METAR_URL = "https://aviationweather.gov/api/data/metar"
 TAF_URL   = "https://aviationweather.gov/api/data/taf"
 
 PUBLISH_URL = "https://www.joandecorts.io/update_aviation.php"
-PUBLISH_KEY = "pr8943p3mk902J9023N09"
+PUBLISH_KEY = os.environ.get("AVIATION_PUBLISH_KEY", "")
+if not PUBLISH_KEY:
+    raise SystemExit("Falta el secret AVIATION_PUBLISH_KEY")
+print("SECRET PROTECTION: variable configurada")
 
 CACHE_PATH = os.path.join("data", "aviation_last.json")
 
