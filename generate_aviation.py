@@ -216,8 +216,8 @@ def save_cache(payload):
 def publish_payload(payload):
     """Publica el JSON a Nominalia amb Auto Retry PRO."""
     retry_status = {500, 501, 502, 503, 504, 520, 521, 522, 523, 524}
-    retry_delays = (5, 10, 20)
-    max_attempts = 4
+    retry_delays = (5, 10, 20, 45)
+    max_attempts = 5
 
     for attempt in range(1, max_attempts + 1):
         print(f"🚀 AUTO RETRY PRO: intent {attempt}/{max_attempts}")
