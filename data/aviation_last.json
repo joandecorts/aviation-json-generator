@@ -1,37 +1,37 @@
 {
-  "generated_at_utc": "2026-12-31T05:15:49.677153+00:00",
+  "generated_at_utc": "2026-12-31T05:35:37.432800+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2026-12-31T05:00:00.000Z",
-        "raw": "METAR LEGE 310500Z VRB01KT 1200 0300 R19/0800D R01/1500D BCFG BR VV009 02/01 Q1012 NOSIG",
+        "issued": "2026-12-31T05:30:00.000Z",
+        "raw": "METAR LEGE 310530Z VRB02KT 5000 0300 R19/0400N R01/1300U BCFG BR VV011 02/02 Q1012 NOSIG",
         "fields": {
-          "category": "LIFR",
+          "category": "MVFR",
           "visibility_m": null,
           "ceiling_ft": null,
           "wind": {
             "dir": "VRB",
-            "speed_kt": 1,
+            "speed_kt": 2,
             "gust_kt": null
           },
           "temp_c": 2,
-          "dewpoint_c": 1,
+          "dewpoint_c": 2,
           "qnh_hpa": 1012
         }
       },
       "taf": {
-        "issued": "2026-12-30T23:00:00.000Z",
-        "raw": "TAF LEGE 302300Z 3100/3124 VRB03KT 9999 FEW020 TX14/3113Z TN04/3106Z TEMPO 3100/3110 3000 BR BKN010 PROB30 TEMPO 3100/3109 0600 FG VV002 TEMPO 3110/3112 01010KT PROB30 TEMPO 3110/3118 RA SHRA FEW020TCU"
+        "issued": "2026-12-31T05:00:00.000Z",
+        "raw": "TAF LEGE 310500Z 3106/0106 VRB03KT 9999 FEW020 TX14/3113Z TN01/0106Z TEMPO 3106/3110 3000 BR BKN010 PROB30 TEMPO 3106/3109 0600 FG VV002 TEMPO 3110/3114 01010KT PROB30 TEMPO 3110/3118 RA SHRA FEW020TCU PROB30 TEMPO 3118/0106 3000 BR BKN010"
       }
     },
     {
       "icao": "LEBL",
       "name": "Barcelona – El Prat",
       "metar": {
-        "issued": "2026-12-31T05:00:00.000Z",
-        "raw": "METAR LEBL 310500Z 33013KT 9999 FEW025 08/06 Q1013 NOSIG",
+        "issued": "2026-12-31T05:30:00.000Z",
+        "raw": "METAR LEBL 310530Z 33013KT 9999 FEW025 08/05 Q1013 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
@@ -42,13 +42,13 @@
             "gust_kt": null
           },
           "temp_c": 8,
-          "dewpoint_c": 6,
+          "dewpoint_c": 5,
           "qnh_hpa": 1013
         }
       },
       "taf": {
-        "issued": "2026-12-30T23:00:00.000Z",
-        "raw": "TAF LEBL 302300Z 3100/3124 31006KT 9999 FEW015 TX16/3113Z TN07/3107Z BECMG 3110/3112 32012KT TEMPO 3112/3116 32015G25KT TEMPO 3116/3121 33006KT"
+        "issued": "2026-12-31T05:00:00.000Z",
+        "raw": "TAF LEBL 310500Z 3106/0106 31006KT 9999 FEW015 TX16/3113Z TN07/3107Z BECMG 3110/3112 32012KT TEMPO 3112/3116 32015G25KT TEMPO 3116/3121 33006KT"
       }
     }
   ]
