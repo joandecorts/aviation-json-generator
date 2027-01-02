@@ -1,47 +1,47 @@
 {
-  "generated_at_utc": "2027-01-02T14:40:49.318319+00:00",
+  "generated_at_utc": "2027-01-02T15:15:47.301004+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2027-01-02T14:30:00.000Z",
-        "raw": "METAR LEGE 021430Z 13006KT 100V160 9999 FEW045 17/05 Q1000 NOSIG",
+        "issued": "2027-01-02T15:00:00.000Z",
+        "raw": "METAR LEGE 021500Z 14012KT 110V180 9999 FEW045 SCT055 14/08 Q1001 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "130",
-            "speed_kt": 6,
+            "dir": "140",
+            "speed_kt": 12,
             "gust_kt": null
           },
-          "temp_c": 17,
-          "dewpoint_c": 5,
-          "qnh_hpa": 1000
+          "temp_c": 14,
+          "dewpoint_c": 8,
+          "qnh_hpa": 1001
         }
       },
       "taf": {
-        "issued": "2027-01-02T11:00:00.000Z",
-        "raw": "TAF LEGE 021100Z 0212/0312 VRB04KT 9999 FEW030 TX18/0213Z TN02/0306Z TEMPO 0212/0215 31010KT TEMPO 0216/0221 3000 SHRA FEW030TCU BECMG 0216/0218 02009KT PROB40 TEMPO 0217/0219 02015G25KT 3000 TSRA FEW030CB BECMG 0303/0305 VRB04KT TEMPO 0303/0312 02007KT"
+        "issued": "2027-01-02T15:09:00.000Z",
+        "raw": "TAF AMD LEGE 021509Z 0215/0312 VRB04KT 9999 FEW030 TX14/0312Z TN02/0306Z TEMPO 0215/0217 14010KT TEMPO 0216/0221 3000 SHRA FEW030TCU BECMG 0216/0218 02009KT PROB40 TEMPO 0217/0219 02015G25KT 3000 TSRA FEW030CB BECMG 0303/0305 VRB04KT TEMPO 0303/0312 02007KT"
       }
     },
     {
       "icao": "LEBL",
       "name": "Barcelona – El Prat",
       "metar": {
-        "issued": "2027-01-02T14:30:00.000Z",
-        "raw": "METAR LEBL 021430Z 26018KT 9999 SCT020 21/06 Q1002 NOSIG",
+        "issued": "2027-01-02T15:00:00.000Z",
+        "raw": "METAR LEBL 021500Z 27020KT 9999 SCT020 20/06 Q1002 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "260",
-            "speed_kt": 18,
+            "dir": "270",
+            "speed_kt": 20,
             "gust_kt": null
           },
-          "temp_c": 21,
+          "temp_c": 20,
           "dewpoint_c": 6,
           "qnh_hpa": 1002
         }
