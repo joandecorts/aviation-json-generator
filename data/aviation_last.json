@@ -1,54 +1,54 @@
 {
-  "generated_at_utc": "2027-01-02T11:05:40.905295+00:00",
+  "generated_at_utc": "2027-01-02T11:35:38.008394+00:00",
   "airports": [
     {
       "icao": "LEGE",
       "name": "Girona – Costa Brava",
       "metar": {
-        "issued": "2027-01-02T11:00:00.000Z",
-        "raw": "METAR LEGE 021100Z 29003KT 9999 FEW035 14/05 Q1000 NOSIG",
+        "issued": "2027-01-02T11:30:00.000Z",
+        "raw": "METAR LEGE 021130Z VRB04KT 9999 FEW035 15/06 Q1000 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
-            "dir": "290",
-            "speed_kt": 3,
+            "dir": "VRB",
+            "speed_kt": 4,
             "gust_kt": null
           },
-          "temp_c": 14,
-          "dewpoint_c": 5,
+          "temp_c": 15,
+          "dewpoint_c": 6,
           "qnh_hpa": 1000
         }
       },
       "taf": {
-        "issued": "2027-01-02T08:13:00.000Z",
-        "raw": "TAF AMD LEGE 020813Z 0208/0306 VRB04KT CAVOK TX15/0213Z TN02/0306Z TEMPO 0209/0212 29020G30KT PROB30 TEMPO 0215/0221 3000 SHRA FEW030TCU PROB40 TEMPO 0214/0224 02009KT"
+        "issued": "2027-01-02T11:00:00.000Z",
+        "raw": "TAF LEGE 021100Z 0212/0312 VRB04KT 9999 FEW030 TX18/0213Z TN02/0306Z TEMPO 0212/0215 31010KT TEMPO 0216/0221 3000 SHRA FEW030TCU BECMG 0216/0218 02009KT PROB40 TEMPO 0217/0219 02015G25KT 3000 TSRA FEW030CB BECMG 0303/0305 VRB04KT TEMPO 0303/0312 02007KT"
       }
     },
     {
       "icao": "LEBL",
       "name": "Barcelona – El Prat",
       "metar": {
-        "issued": "2027-01-02T11:00:00.000Z",
-        "raw": "METAR LEBL 021100Z 27020KT 230V290 9999 SCT020 BKN053 17/06 Q1003 NOSIG",
+        "issued": "2027-01-02T11:30:00.000Z",
+        "raw": "METAR LEBL 021130Z 27022G32KT 250V310 9999 SCT020 SCT052 19/07 Q1003 NOSIG",
         "fields": {
           "category": "VFR",
           "visibility_m": 10000,
           "ceiling_ft": null,
           "wind": {
             "dir": "270",
-            "speed_kt": 20,
+            "speed_kt": 22,
             "gust_kt": null
           },
-          "temp_c": 17,
-          "dewpoint_c": 6,
+          "temp_c": 19,
+          "dewpoint_c": 7,
           "qnh_hpa": 1003
         }
       },
       "taf": {
-        "issued": "2027-01-02T05:00:00.000Z",
-        "raw": "TAF LEBL 020500Z 0206/0306 25012KT 9999 FEW020 TX19/0213Z TN10/0207Z TEMPO 0210/0219 28015G25KT BECMG 0218/0220 33010KT"
+        "issued": "2027-01-02T11:00:00.000Z",
+        "raw": "TAF LEBL 021100Z 0212/0312 27012KT 9999 FEW030 TX19/0214Z TN08/0307Z TEMPO 0212/0220 28018G30KT BECMG 0218/0220 33012KT PROB40 TEMPO 0219/0304 33015G25KT"
       }
     }
   ]
